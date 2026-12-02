@@ -4,8 +4,8 @@ comuni.py
 Cosa fa: legge il foglio "Comuni" del file dei confini ISTAT e salva una
 tabella con una riga per comune e il codice della provincia a cui appartiene.
 
-File di partenza: data/raw/Confini_ISTAT_2023_centroidi.xlsx (foglio "Comuni")
-    (confini ISTAT al 01/01/2023)
+File di partenza: data/raw/Confini_ISTAT_2025_centroidi.xlsx (foglio "Comuni")
+    (confini ISTAT al 01/01/2025, versione generalizzata: 7.896 comuni)
 File prodotto:    data/interim/comuni.parquet
 Colonne prodotte: cod_comune, cod_provincia
 Note:             - cod_comune è il codice ISTAT a 6 cifre come testo
@@ -20,7 +20,7 @@ from pathlib import Path
 import pandas as pd
 
 # Dove sono i file. I percorsi partono dalla cartella principale del progetto.
-FILE_PARTENZA = Path("data/raw/Confini_ISTAT_2023_centroidi.xlsx")
+FILE_PARTENZA = Path("data/raw/Confini_ISTAT_2025_centroidi.xlsx")
 FOGLIO = "Comuni"
 FILE_PRODOTTO = Path("data/interim/comuni.parquet")
 
