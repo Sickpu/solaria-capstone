@@ -233,4 +233,6 @@ data/raw/era5/
 .venv/
 /models/
 *.nc
+.claude/
+
  
