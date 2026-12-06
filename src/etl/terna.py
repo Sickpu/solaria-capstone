@@ -113,6 +113,5 @@ def main():
     FILE_PRODOTTO.parent.mkdir(parents=True, exist_ok=True)
     df.to_parquet(FILE_PRODOTTO, index=False)
     print(f"Salvato {FILE_PRODOTTO}: {len(df)} righe")
-
 if __name__ == "__main__":
     main()
