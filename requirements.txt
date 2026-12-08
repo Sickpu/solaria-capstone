@@ -22,3 +22,5 @@ pytest
 ipykernel
 entsoe-py
 python-dotenv
+xlrd
+holidays
