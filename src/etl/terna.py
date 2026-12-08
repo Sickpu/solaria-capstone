@@ -120,6 +120,5 @@ def main():
     df.to_parquet(FILE_PRODOTTO, index=False)
     print(f"Salvato {FILE_PRODOTTO}: {len(df)} righe")
 
-
 if __name__== "__main__":
     main()
