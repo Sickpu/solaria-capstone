@@ -90,6 +90,8 @@ def trasforma(df):
 
 
 def controlla(df):
+    assert len(df) == 107, f"Attese 107 province, trovate {len(df)}"
+    assert df["cod_prov"].is_unique, "Ci sono province ripetute"
     assert pd.api.types.is_integer_dtype(df["cod_prov"]), (
         "Errore: 'cod_prov' non è in formato numerico (intero)."
     )
