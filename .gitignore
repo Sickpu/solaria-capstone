@@ -222,7 +222,9 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# data/
+data/*
+!data/raw/
+data/raw/era5/
 .env
 .venv/
 /models/
