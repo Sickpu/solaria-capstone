@@ -17,7 +17,7 @@ from pathlib import Path
 FILE_PARTENZA = Path("data/raw/terna/consumo_2025.xlsx")
 FILE_CODICI = Path("data/interim/province_codici.parquet")
 FILE_CORRISPONDENZE = Path("src/etl/corrispondenze_nomi.csv")
-FILE_PRODOTTO = Path("data/interim/terna_parquet")
+FILE_PRODOTTO = Path("data/interim/terna.parquet")
 
 
 def leggi():
