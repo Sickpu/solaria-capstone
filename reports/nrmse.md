@@ -1,11 +1,36 @@
-Proposta NRMSE
+ Proposta NRMSE
 
-Per valutare quanto sono precise le previsioni, propongo di utilizzare tre misure:
+Per valutare quanto sono precise le previsioni, utilizziamo tre misure:
 
 * MAE: misura l’errore medio tra previsione e valore reale.
 * RMSE: misura l’errore dando più peso agli errori grandi.
-* NRMSE: permette di confrontare gli errori usando una scala di riferimento.
+* NRMSE: permette di confrontare gli errori rispetto a un valore di riferimento.
 
-Per i prezzi dell’energia, propongo di calcolare l’errore considerando tutte le ore e rapportarlo alla media dei valori assoluti dei prezzi reali.
+Prezzi dell’energia:
 
-Per la produzione fotovoltaica, propongo invece di considerare soltanto le ore diurne, per evitare che le ore notturne, quando la produzione è zero, influenzino troppo il risultato.
+Per i prezzi, calcoliamo l’RMSE considerando tutte le ore e lo dividiamo per la media dei valori assoluti dei prezzi reali.
+
+Formula:
+NRMSE = RMSE / media dei valori assoluti dei prezzi reali × 100
+
+Produzione fotovoltaica
+
+Per il solare consideriamo soltanto le ore in cui la produzione reale è maggiore di zero, escludendo le ore notturne.
+
+Utilizziamo due misure:
+
+1. Misura principale
+
+Dividiamo l’RMSE per la potenza installata dell’impianto.
+
+Formula:
+NRMSE = RMSE / potenza installata × 100
+
+2. Misura aggiuntiva
+
+Dividiamo l’RMSE per la produzione media reale nelle ore considerate.
+
+Formula:
+NRMSE = RMSE / produzione media nelle ore diurne × 100
+
+La prima misura è quella principale. La seconda permette di confrontare il risultato utilizzando un criterio di valutazione diverso (piu preciso).
