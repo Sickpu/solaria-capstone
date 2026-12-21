@@ -24,3 +24,4 @@ entsoe-py
 python-dotenv
 xlrd
 holidays
+pdfplumber
