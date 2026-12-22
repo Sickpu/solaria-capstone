@@ -1,0 +1,6 @@
+localita,ore_registrate,stato_periodo,produzione_stimata_kwh
+Roma,8760,Fallback su ultimo anno disponibile (2023),4372.81
+Milano,8760,Fallback su ultimo anno disponibile (2023),4159.77
+Napoli,8760,Fallback su ultimo anno disponibile (2023),4400.88
+Torino,0,"Errore: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+Palermo,0,"Errore: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
